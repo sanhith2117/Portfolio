@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# Local backups & editor/temp artifacts
+backup-*/
+*.backup*
+*.old
+*.tmp
+*.log
+styles.txt
+styles_check.txt
+null
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment files
+.env
+.env.*
+
+dist/
